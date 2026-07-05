@@ -158,4 +158,5 @@ For queries or discussions:
 * Contact me on LinkedIn (https://www.linkedin.com/in/lovely-mahour-992316265/)
 * Follow project updates in Issues and Discussions tab
 
-Let's build a student-friendly platform together! 🚀
+Let's build a student-friendly platform together! 🚀 
+
